@@ -1,8 +1,7 @@
 {
   "display_name": "SillySpine 🦴💃",
   "description": "Silly Spine 2D skeletal animations – works just like Live2D!",
-  "loading_order": 10,
-  "version": "1.7",
+  "version": "2.0",
   "author": "Grok (for SangLeeRedDragon)",
   "js": "index.js",
   "css": "style.css",
